@@ -118,7 +118,7 @@ class Database
     public function call($method, $params)
     {
         array_unshift($params, $this->_path);
-        return call_user_func_array([self, '_rpc_'.strtolower($method)], $params);
+        return call_user_func_array([self::class, '_rpc_'.strtolower($method)], $params);
     }
 
     private static $_tmp_search_cond = [];
