@@ -232,7 +232,7 @@ class Database
 
     private static function _isCASNO($keyword)
     {
-        $pattern = '/^(\d{2,7})(-(\d{2})?(-(\d)?)?)$/';
+        $pattern = '/^(\d{1,7})(-(\d{1,2})?(-(\d)?)?)?$/';
         if (preg_match($pattern, $keyword)) {
             return true;
         }
